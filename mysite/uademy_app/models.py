@@ -14,7 +14,7 @@ class UserProfile(AbstractUser):
     phone_number = PhoneNumberField(null=True, blank=True)
     bio = models.TextField(null=True, blank=True)
 
-    def str(self):
+    def __str__(self):
         return f'{self.first_name}'
 
 class Category(models.Model):
